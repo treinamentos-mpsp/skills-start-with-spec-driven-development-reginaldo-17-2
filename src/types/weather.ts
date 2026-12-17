@@ -12,13 +12,6 @@ export interface Location {
   admin1?: string;
 }
 
-export interface DailyForecast {
-  time: string[];
-  temperature_2m_max: number[];
-  temperature_2m_min: number[];
-  weather_code: WmoCode[];
-}
-
 /** Dados de previsão do tempo (unidades SI) */
 export interface WeatherData {
   location: Location;
@@ -29,7 +22,6 @@ export interface WeatherData {
     wind_speed_10m: number;
     relative_humidity_2m: number;
   };
-  daily: DailyForecast;
 }
 
 /** Estado de uma requisição assíncrona */
